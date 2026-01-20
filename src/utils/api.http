@@ -1,0 +1,8 @@
+### Login Request (Get your Token here)
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "234g1a05a2@srit.ac.in",
+  "password":"123456"
+}

@@ -1,0 +1,11 @@
+import mongoose from "mongoose";
+
+const NoteSchema = new mongoose.Schema({
+  title: { type: String, required: true },
+  filename: { type: String }, // saved file name in uploads/notes
+  fileUrl: { type: String },  // optional external url
+  teacherId: { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true },
+  classId: { type: mongoose.Schema.Types.ObjectId, ref: "Class" }
+}, { timestamps: true });
+
+export default mongoose.model("Note", NoteSchema);

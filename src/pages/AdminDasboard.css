@@ -1,0 +1,32 @@
+.admin-dashboard {
+  padding: 20px;
+}
+
+.admin-dashboard table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.admin-dashboard th, .admin-dashboard td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.admin-dashboard th {
+  background: #f4f4f4;
+}
+
+.admin-dashboard button {
+  background: green;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.admin-dashboard button:hover {
+  background: darkgreen;
+}
